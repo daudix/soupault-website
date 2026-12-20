@@ -27,8 +27,10 @@
     --Highlight-kwb: #0057ae;
     --Highlight-kwc: #000000;
     --Highlight-kwd: #010181;
+}
 
-    @media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: dark) {
+    :root {
         --Canvas-bg: #201b1b;
         --Canvas-color: #fff;
         --Pre-bg: #151515;
